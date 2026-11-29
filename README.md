@@ -48,6 +48,8 @@ Leadership and RevOps teams lose hours every Monday assembling weekly performanc
 
 ## Architecture & Node Breakdown
 
+![Workflow Overview](assets/workflow-overview.png)
+
 ### Visual Flow Diagram (Mermaid)
 
 ```mermaid
